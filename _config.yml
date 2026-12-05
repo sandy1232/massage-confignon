@@ -4,7 +4,7 @@ description: "L’instant-précieux — Institut de massages de bien-être à Co
 locale: fr
 country: FR # FB ne reconnait pas CH
 
-url: "https://massage-confignon.ch/"
+url: "https://massage-confignon.ch"
 
 markdown: kramdown
 kramdown:
