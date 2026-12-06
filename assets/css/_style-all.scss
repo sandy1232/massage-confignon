@@ -304,16 +304,36 @@ div.gift-up-target {
 	background-color: rgba(255, 255, 255, 1);
 }
 
-/* Menu plus grand et plus lisible (décembre 2026) */
-@media (min-width: 1150px) {
-	.navbar-nav.navbar-right li a {
-		font-size: 13pt;
+/* Bons cadeaux en doré dans le menu, pour mieux le voir (décembre 2026) */
+.navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"],
+.navbar-default .nav .active a[href="bons-cadeaux.html"] {
+	color: #ffbf2e;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+.navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"]:hover,
+.navbar-default .nav .active a[href="bons-cadeaux.html"]:hover {
+	color: #ffd56b;
+	cursor: pointer;
+}
+/* Sur les pages au fond clair (accueil, etc.) : petit fond sombre pour que le doré ressorte */
+html.html-bkg-1 .navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"],
+html.html-bkg-4 .navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"] {
+	color: #ffcc4d;
+	background-color: rgba(90, 30, 20, 0.72);
+	border-radius: 16px;
+	text-shadow: none;
+}
+@media (min-width: 768px) {
+	html.html-bkg-1 .navbar-nav.navbar-right li a[href="bons-cadeaux.html"],
+	html.html-bkg-4 .navbar-nav.navbar-right li a[href="bons-cadeaux.html"] {
+		padding: 6px 12px;
+		margin-top: 9px;
 	}
 }
 @media (max-width: 767px) {
-	.navbar-nav.navbar-right li a {
-		font-size: 14pt;
-		padding-top: 12px;
-		padding-bottom: 12px;
+	html.html-bkg-1 .navbar-nav.navbar-right li a[href="bons-cadeaux.html"],
+	html.html-bkg-4 .navbar-nav.navbar-right li a[href="bons-cadeaux.html"] {
+		display: inline-block;
+		margin-left: 15px;
 	}
 }
