@@ -12,6 +12,9 @@ image-de-fond: html-bkg-5
 ***<i class="fa fa-gift" aria-hidden="true"></i> Fais plaisir à tes proches <i class="fa fa-gift" aria-hidden="true"></i>***
 ***Offre un bon cadeau !***
 
+🎁 Reçois ton bon tout de suite par e-mail, prêt à imprimer. Idéal pour Noël, même à la dernière minute !
+Paiement sécurisé par PayPal.
+
 {% include bons-cadeaux.liquid %}
 
 ## Un bon cadeau massage à Genève, pour offrir un vrai moment de douceur
