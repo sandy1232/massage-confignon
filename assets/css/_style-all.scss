@@ -303,3 +303,17 @@ div.fb-like {
 div.gift-up-target {
 	background-color: rgba(255, 255, 255, 1);
 }
+
+/* Menu plus grand et plus lisible (décembre 2026) */
+@media (min-width: 1000px) {
+	.navbar-nav.navbar-right li a {
+		font-size: 13pt;
+	}
+}
+@media (max-width: 767px) {
+	.navbar-nav.navbar-right li a {
+		font-size: 14pt;
+		padding-top: 12px;
+		padding-bottom: 12px;
+	}
+}
