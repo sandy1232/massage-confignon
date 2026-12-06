@@ -12,7 +12,7 @@ image-de-fond: html-bkg-5
 ***<i class="fa fa-gift" aria-hidden="true"></i> Fais plaisir à tes proches <i class="fa fa-gift" aria-hidden="true"></i>***
 ***Offre un bon cadeau !***
 
-🎁 Reçois ton bon tout de suite par e-mail, prêt à imprimer. Idéal pour Noël, même à la dernière minute !
+🎁 Reçois ton bon tout de suite par e-mail, prêt à imprimer. Idéal pour toutes les occasions, même à la dernière minute !
 Paiement sécurisé par PayPal.
 
 {% include bons-cadeaux.liquid %}
@@ -32,7 +32,6 @@ C’est l’idée parfaite pour **Noël**, un anniversaire, la fête des mères,
 **Envie d’un cadeau encore plus original ?** Je glisse aussi le bon dans une jolie **fiole faite main**, en édition limitée. Écris-moi pour la réserver.
 
 📍 L’Instant Précieux, Confignon à Genève
-
 
 ---
 
