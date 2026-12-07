@@ -304,15 +304,15 @@ div.gift-up-target {
 	background-color: rgba(255, 255, 255, 1);
 }
 
-/* Menu en grenat sur toutes les pages, Massages et Bons cadeaux soulignés (décembre 2026) */
+/* Menu en noir sur toutes les pages, Massages et Bons cadeaux soulignés (décembre 2026) */
 html .navbar-default .navbar-nav.navbar-right li a,
 html .navbar-default .nav .active a {
-	color: firebrick;
+	color: #111111;
 	text-shadow: none;
 }
 html .navbar-default .navbar-nav.navbar-right li a:hover,
 html .navbar-default .nav .active a:hover {
-	color: #8b1a1a;
+	color: #555555;
 }
 html .navbar-default .navbar-nav.navbar-right li a[href="massages.html"],
 html .navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"] {
