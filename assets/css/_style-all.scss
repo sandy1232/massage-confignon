@@ -304,29 +304,20 @@ div.gift-up-target {
 	background-color: rgba(255, 255, 255, 1);
 }
 
-/* Bons cadeaux et Massages mis en valeur dans le menu : doré + souligné (décembre 2026) */
-.navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"],
-.navbar-default .nav .active a[href="bons-cadeaux.html"],
-.navbar-default .navbar-nav.navbar-right li a[href="massages.html"],
-.navbar-default .nav .active a[href="massages.html"] {
-	color: #ffbf2e;
+/* Menu en grenat sur toutes les pages, Massages et Bons cadeaux soulignés (décembre 2026) */
+html .navbar-default .navbar-nav.navbar-right li a,
+html .navbar-default .nav .active a {
+	color: firebrick;
+	text-shadow: none;
+}
+html .navbar-default .navbar-nav.navbar-right li a:hover,
+html .navbar-default .nav .active a:hover {
+	color: #8b1a1a;
+}
+html .navbar-default .navbar-nav.navbar-right li a[href="massages.html"],
+html .navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"] {
 	text-decoration: underline;
 	text-decoration-thickness: 2px;
 	text-underline-offset: 5px;
-	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
-}
-.navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"]:hover,
-.navbar-default .nav .active a[href="bons-cadeaux.html"]:hover,
-.navbar-default .navbar-nav.navbar-right li a[href="massages.html"]:hover,
-.navbar-default .nav .active a[href="massages.html"]:hover {
-	color: #ffd56b;
 	cursor: pointer;
-}
-/* Sur les pages au fond clair (accueil) : on garde la couleur du menu, avec le soulignement */
-html.html-bkg-1 .navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"],
-html.html-bkg-1 .navbar-default .navbar-nav.navbar-right li a[href="massages.html"],
-html.html-bkg-4 .navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"],
-html.html-bkg-4 .navbar-default .navbar-nav.navbar-right li a[href="massages.html"] {
-	color: firebrick;
-	text-shadow: none;
 }
