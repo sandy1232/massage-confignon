@@ -303,21 +303,3 @@ div.fb-like {
 div.gift-up-target {
 	background-color: rgba(255, 255, 255, 1);
 }
-
-/* Menu en noir sur toutes les pages, Massages et Bons cadeaux soulignés (décembre 2026) */
-html .navbar-default .navbar-nav.navbar-right li a,
-html .navbar-default .nav .active a {
-	color: #111111;
-	text-shadow: none;
-}
-html .navbar-default .navbar-nav.navbar-right li a:hover,
-html .navbar-default .nav .active a:hover {
-	color: #555555;
-}
-html .navbar-default .navbar-nav.navbar-right li a[href="massages.html"],
-html .navbar-default .navbar-nav.navbar-right li a[href="bons-cadeaux.html"] {
-	text-decoration: underline;
-	text-decoration-thickness: 2px;
-	text-underline-offset: 5px;
-	cursor: pointer;
-}
